@@ -1,0 +1,188 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans Georgian", sans-serif;
+  background: linear-gradient(135deg, #c8eef3, #f5fbfc);
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+/* === Header === */
+header {
+  background: linear-gradient(120deg, #007a91, #00bfa6);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  width: 100%;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeInDown 1s ease-out;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+header h3 {
+  color: #d3f8ff;
+  font-weight: 400;
+  margin-top: 8px;
+  font-size: 1.2rem;
+}
+
+/* === მთავარი ნაწილი === */
+main {
+  max-width: 950px;
+  margin: 40px auto;
+  width: 90%;
+  animation: fadeIn 1.5s ease;
+}
+
+/* === სექციები === */
+section {
+  background: #ffffffdd;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 100, 120, 0.2);
+  margin-bottom: 40px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(0, 150, 180, 0.3);
+}
+
+section h2 {
+  color: #007b8f;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+p {
+  line-height: 1.8;
+  color: #101010;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* === გალერეა === */
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.gallery img {
+  width: 270px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 150, 200, 0.9);
+}
+
+/* === ციტატები === */
+aside {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(43, 86, 120, 0.3);
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+aside h2 {
+  color: #014b52;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+
+blockquote {
+  font-style: italic;
+  color: #003030;
+  background: rgba(220, 250, 255, 0.7);
+  padding: 15px;
+  border-left: 5px solid #05bfdc;
+  margin: 10px 0;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+blockquote:hover {
+  background: rgba(200, 245, 250, 0.9);
+}
+
+/* === Footer === */
+footer {
+  background: linear-gradient(120deg, #007a8a, #004f55);
+  padding: 35px 20px;
+  width: 100%;
+  color: #e5e5e5;
+  border-radius: 25px 25px 0 0;
+  text-align: left;
+}
+
+footer h2 {
+  color: #58ecc7;
+  margin-bottom: 10px;
+}
+
+footer ul {
+  margin: 0;
+  padding-left: 25px;
+  list-style-type: square;
+}
+
+footer li {
+  margin-bottom: 5px;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* === ანიმაციები === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === მობილურისთვის === */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  .gallery img {
+    width: 90%;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  p {
+    text-align: left;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
